@@ -1,0 +1,19 @@
+Δημοτική Βιβλιοθήκη — Πηγές φωτογραφιών
+
+1. Αίθουσα ανάγνωσης
+Δημιουργός: Leo Okuyama
+Τίτλος: Books on shelves in a modern library reading area
+Δημοσίευση: 24 Αυγούστου 2025
+Πηγή: https://unsplash.com/photos/books-on-shelves-in-a-modern-library-reading-area-kmVR1xWdSxs
+Αρχείο: prototype/pictures/library-reading.jpg (1200 × 800)
+Χρήση: ενδεικτική φωτογραφία στην αρχική και εικονογράφηση στις φόρμες όπου επιτρέπει η διάταξη.
+
+2. Πρόσοψη βιβλιοθήκης
+Δημιουργός: chris robert (όπως εμφανίζεται στο Unsplash)
+Τίτλος: A building with a sign that reads public library
+Δημοσίευση: 30 Απριλίου 2023
+Πηγή: https://unsplash.com/photos/a-building-with-a-sign-that-reads-public-library-E933tEDII1k
+Αρχείο: prototype/pictures/library-portico.jpg (1600 × 1124)
+Χρήση: ενδεικτική πρόσοψη με την επιγραφή «PUBLIC LIBRARY», στην ενότητα της συλλογής. Η CSS προσαρμόζει την περικοπή στο διαθέσιμο πλαίσιο.
+
+Οι δύο σελίδες φωτογραφίας αναφέρουν «Free to use under the Unsplash License». Η άδεια επιτρέπει δωρεάν χρήση, αντιγραφή, τροποποίηση και διανομή των φωτογραφιών, με τους όρους της. Η πλήρης άδεια βρίσκεται στο https://unsplash.com/license. Έλεγχος πηγών και άδειας στις 12 Δεκεμβρίου 2026.
